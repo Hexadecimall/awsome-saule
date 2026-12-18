@@ -15,6 +15,8 @@ A community-maintained list of libraries, native packages, tools, and projects f
 - [Saule website](https://lauriszz123.github.io/saule/) — installation, guides, and the playground.
 - [Language guide](https://github.com/lauriszz123/saule/blob/main/LANGUAGE.md) — syntax, types, modules, and packages.
 - [Standard library reference](https://github.com/lauriszz123/saule/blob/main/DOCS.md) — built-in APIs.
+- [Saule releases](https://github.com/lauriszz123/saule/releases) — toolchain downloads and release notes. Use `saule upgrade` to update an existing installation.
+- [Automatic update notices (#159)](https://github.com/lauriszz123/saule/issues/159) — proposed once-per-release notices; track the issue for availability.
 
 ## Packages
 
@@ -30,6 +32,7 @@ Prefer a release tag when one exists and commit `saule.lock` to record the exact
 
 | Package | What it does | Setup note |
 | --- | --- | --- |
+| [JSON](https://github.com/lauriszz123/saule-json) | Parse and write JSON, with typed values and readers that return fallbacks. | Import name: `json`; requires Saule 26.32 or later. |
 | [Log](https://github.com/lauriszz123/saule-log) | Logging for Saule programs. | Import name: `log`. |
 | [UIKit](https://github.com/lauriszz123/saule-uikit) | Declarative, SwiftUI-inspired view toolkit. | Import name: `uikit`; see its README for setup. |
 | [numsol](https://github.com/lauriszz123/saule-numsol) | NumPy-style n-dimensional arrays in Saule. | Import name: `numsol`. |
